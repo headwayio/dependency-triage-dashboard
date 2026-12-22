@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Dependency triage</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/workspace.css">
+</head>
+<body>
+  <header>
+    <div class="header-row">
+      <h1><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7 12 2 22 7 12 12Z M2 12 12 17 22 12 M2 17 12 22 22 17"/></svg></span>Dependency triage<span class="org" id="orgLabel"></span></h1>
+      <div class="spacer"></div>
+      <div class="health"><span class="dot" id="healthDot"></span><span id="healthText">Checking GitHub…</span></div>
+      <div class="controls">
+        <button id="commandBtn" aria-keyshortcuts="Control+k Meta+k" title="Search repositories and actions (Ctrl or ⌘ K)">Find <kbd>⌘ K</kbd></button>
+        <button id="jobsBtn">Jobs</button>
+        <button id="settingsBtn">Settings</button>
+        <button id="helpBtn" class="help-btn" title="Keyboard shortcuts" aria-label="Keyboard shortcuts">?</button>
+        <button id="refreshBtn">Refresh</button>
+      </div>
+    </div>
+    <div class="desk-nav"><nav id="tabs" aria-label="Workspaces"></nav><div id="freshness" aria-live="polite"></div><div id="summary"></div></div>
+    <div id="banner"></div>
+  </header>
+  <main id="content" aria-label="Dependency dashboard"><div class="loading"><span class="spin"></span>Loading alerts from GitHub…</div></main>
+  <script src="/workflow.js"></script>
+  <script src="/workspaces.js"></script>
+  <script src="/desk.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
